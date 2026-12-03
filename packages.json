@@ -1,7 +1,7 @@
 {
   "repo": "vitra",
   "arch": "x86_64",
-  "generated": 1796330456,
+  "generated": 1796331905,
   "packages": [
     {
       "depends": [],
@@ -835,14 +835,14 @@
         "GPL-3.0-or-later"
       ],
       "pkgname": "vtx",
-      "pkgver": "0.2.0-1",
+      "pkgver": "0.2.1-1",
       "pkgdesc": "The Vitra package manager: [vitra] repo, Arch repos and the AUR in one command",
       "url": "https://github.com/femboyss/vtx",
-      "builddate": "1795533922",
+      "builddate": "1796331898",
       "packager": "Unknown Packager",
-      "size": "84695",
-      "file": "vtx-0.2.0-1-any.pkg.tar.zst",
-      "filesize": 44227,
+      "size": "85138",
+      "file": "vtx-0.2.1-1-any.pkg.tar.zst",
+      "filesize": 45659,
       "signed": false
     },
     {
